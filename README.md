@@ -1,6 +1,6 @@
 # Computer Vision Homework
 
-This repository contains homework assignments and notebooks for the Computer Vision course. It primarily features a digit classifier implementation using neural networks.
+This repository contains homework assignments and notebooks for the Computer Vision course. It primarily features a Image processing and digit classifier.
 
 
 ## Assignment Details
