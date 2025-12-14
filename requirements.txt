@@ -1,0 +1,8 @@
+numpy
+matplotlib
+scikit-image
+opencv-python
+jupyter
+keras
+tensorflow
+natsort
